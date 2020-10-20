@@ -1,6 +1,8 @@
 Results of testing with `PractRand-RNG_test version 0.95`
 
-`./ranluxpp_test 6` outputs 9 (nine) 64-bit unsigned integers at each RANLUX step. 
+`./ranluxpp_test 6` outputs 9 (nine) 64-bit unsigned integers at each RANLUX step.
+
+Tested on Intel i7-8650U CPU @ 1.90GHz with 32GiB RAM. 
 
 ```
 $ time ./ranluxpp_test 6 >(~/rpmbuild/BUILD/practrand-0.95/PractRand-RNG_test stdin64 -tlmax 32T -multithreaded) | tee ranluxpp-PractRand.log                                                                                               
