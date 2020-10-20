@@ -1,8 +1,8 @@
 Results of testing with `PractRand-RNG_test version 0.95`
 
-TL;DR: RANLUX has passed PractRand test. Tested up to 32TiB of the output. 
+TL;DR: RANLUX has passed [PractRand](https://sourceforge.net/projects/pracrand/) test. Tested up to 32TiB of the output. 
 
-`./ranluxpp_test 6` outputs 9 (nine) 64-bit unsigned integers at each RANLUX step.
+`./ranluxpp_test 6` outputs 9 (nine) 64-bit unsigned integers at each RANLUX step. See [code](https://github.com/jirka-h/ranluxpp/blob/master/tests/ranluxpp_test.cxx#L64)
 
 Tested on Intel i7-8650U CPU @ 1.90GHz with 32GiB RAM. 
 
